@@ -1,21 +1,50 @@
-# 파이썬 캐시/환경 무시
+# 환경 변수 및 시크릿
+.env
+.env.local
+*.key
+
+# 파이썬 캐시/환경
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
 .venv
 venv/
+env/
+*.egg-info/
+dist/
+build/
 
-# Jupyter 노트북 체크포인트 무시
+# Jupyter 노트북
 .ipynb_checkpoints/
+*.ipynb_checkpoints
 
-# OS/에디터 파일 무시
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS 파일
 .DS_Store
 Thumbs.db
 
-# 기타
+# 로그 파일
 *.log
+logs/
 
-# chroma_db 벡터DB 데이터/인덱스 무시
+# 데이터베이스
 chroma_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Neo4j
+neo4j_data/
+
+# 임시 파일
+*.tmp
+*.temp
+.cache/
 
